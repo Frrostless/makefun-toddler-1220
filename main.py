@@ -8,8 +8,8 @@ parent, to /output/entry.txt.
 import os
 
 LINE = (
-    '"If I have to sleep, I will dream about broccoli and tell '
-    'Grandma you put it in my dreams."'
+    '"Stories make me sleepy, so three more stories means I sleep '
+    'three times faster, that\'s math."'
 )
 
 
